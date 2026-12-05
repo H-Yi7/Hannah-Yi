@@ -1,1 +1,8 @@
 # Hannah-Yi
+
+My name is Hannah Yi, and I am an aspiring proptech entrepreneur. I am a firm believer in lifelong learning and continuously applying the knowledge and skills we build to improve our communities. Life’s greatest fulfillment is rooted in discovering what we gravitate towards and spending our days mastering that.
+
+Prior to graduate school, I built a career in commercial real estate as an Associate Underwriter in the National Commercial Services division of First American Financial Corporation that handled the title, escrow, and closing of large and complex commercial deals. In my role, I closely collaborated with counsel and the in-house teams of commercial developers, major retailers, industrial lenders, large-scale construction groups, and multifamily housing firms on deals ranging from $1M to $500M. I will graduate with my JD this May (followed by taking the Washington bar exam in the summer), and I will complete my MBA the following December. My primary interests lie at the intersection of commercial real estate and AI, and I see great potential for AI to bring commercial real estate services forward into the 21st century with optimized data efficiency. My short-term plan is to employ what I learned in the classroom to navigate the ever-evolving landscape of technology in the commercial real estate sphere. Long-term, I am considering real estate operations at the organizational level. In my free time, I enjoy strolling through art museums or reading about wine.
+<img width="468" height="312" alt="image" src="https://github.com/user-attachments/assets/86bb417c-0b04-4cba-a256-c8c53048ce0a" />
+
+Drafted with help from Claude (Anthropic, 2026); reviewed and edited by me.
