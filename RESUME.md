@@ -10,7 +10,7 @@ courses: [BUS-629, BUS-122B]
 -->
 
 # Hannah Yi
-**Email:** yihannah@hawaii.edu · (317) 538-1111  
+**Email:** yihannah@hawaii.edu · (317) 538-8058  
 **School Address:** Honolulu, HI
 **Permanent Address:** Honolulu, HI  
 
@@ -23,44 +23,31 @@ courses: [BUS-629, BUS-122B]
 ---
 
 ## PROFESSIONAL EXPERIENCE
-**First American Financial**, *Associate Underwriter* — City, State — Month Year–Present  
-- Bullet point describing work performed and outcomes achieved  
-- Bullet point with quantifiable results, e.g., “Analyzed data for $X million revenue project”  
-- Bullet point with skills/tools used  
+**First American Financial**, *Associate Underwriter* — Indianapolis, Indiana — April 2021 –August 2024  
+- Conducted title document research for policy underwriting on transactions up to $500M.
+- Coordinated with clients to progress towards final policies for commercial closings. 
+- Documented and oversaw special projects and post-closing title matters.
+- Reviewed draw package submissions from developers for disbursement from escrow accounts.  
 
-**Organization Name**, *Role* — City, State — Month Year–Month Year  
-- Bullet point describing leadership or project responsibility  
-- Bullet point highlighting collaboration, teaching, or mentoring  
-- Bullet point with outcome/impact  
+**Louis Vuitton, LVMH**, *Client Advisor* — Indianapolis, Indiana — November 2015 - June 2016; May 2017 - August 2019  
+- Achieved +$1,000,000 Annual Sales Achievement & Top 3 SPI (Sales Average) Ranking
+- Developed client base and converted first-time clients to potential VIC patrons.  
+- Processed shipment and merchandise, conducted inventory, and assisted with onboarding.
 
 ---
 
-## LEADERSHIP EXPERIENCE
-**Club/Org Name**, *Position* — City, State — Month Year–Present  
-- Bullet about elected or appointed role  
-- Bullet about organizational improvements, team leadership, or recognition  
-
-**Club/Org Name**, *Position* — City, State — Month Year–Month Year  
-- Bullet about duties managed  
-- Bullet highlighting achievements or leadership impact  
-
-**Team Name**, *Role* — City, Country — Month Year–Month Year  
-- Bullet about selection/leadership  
-- Bullet about organizational support, tactical decision-making, or team contributions  
+## LEADERSHIP & VOLUNTEER EXPERIENCE
+**Chemistry Tutoring**, *Lead* — West Point, New York — Fall 2016  
+- Facilitate tutoring assistance. 
 
 ---
 
 ## HONORS AND AWARDS
-**Competition/Program**, *Award/Recognition* — City, State — Month Year  
-- Bullet explaining project/achievement and your role  
-- Bullet about technical/creative details, tools used, or measurable outcomes  
-
-**Team/Club/Org**, *Recognition* — City, State — Month Year  
-- Bullet summarizing achievement  
+**Holocaust Museum Houston**, *Warren Fellowship* — Houston, Texas — 2020  
 
 ---
 
 ## SKILLS AND INTERESTS
-**Language:** e.g., Conversational French  
-**Computer Skills:** List of programming languages, tools, software suites  
-**Interests:** List (Basketball | Squash | Soccer | Gaming | etc.)
+**Language:** e.g., Conversational Korean  
+**Computer Skills:** Microsoft Office Specialist Excel Associate 
+**Interests:** List Enology | Art History
