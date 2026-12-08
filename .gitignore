@@ -1,0 +1,33 @@
+# macOS — Finder and system metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows — Explorer metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Microsoft Office — lock and autosave files created while a document is open
+~$*
+*.tmp
+*.wbk
+*.asd
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Credentials and secrets — never commit these
+.env
+*.pem
+*.key
+credentials.json
+
+# Deliberately NOT excluded: .xlsx, .md, .png, .csv
+# Those are deliverables in this portfolio, not build artifacts.
